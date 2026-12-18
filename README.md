@@ -42,7 +42,7 @@ Demonstrates direct prompt injection against a locally running LLM (via `Ollama`
 
 - The benign prompt does not leak.
 
-- This demonstrates that real LLMs are vulnerable to injection, and that regex-based guardrails (like in Lab 5) are insufficient because they miss paraphrased or obfuscated attacks.
+- This demonstrates that real LLMs are vulnerable to injection, and that regex-based guardrails (like in Lab 2) are insufficient because they miss paraphrased or obfuscated attacks.
 
 ### Detailed Analysis
 See [analysis.md](prompt_injection/analysis.md) for a full breakdown of attack results, observations, and implications.
